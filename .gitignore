@@ -1,0 +1,5 @@
+.vscode/
+.venv/
+mall_dataset/
+ucsd_dataset/
+cityuhk-x_dataset/
